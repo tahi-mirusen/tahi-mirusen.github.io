@@ -11,6 +11,16 @@
   ],
   "posts": [
     {
+      "id": "entry-2a3cd3db-7c10-45c0-9bc6-f7a0f5122ce5",
+      "title": "ADBセットアップスクリプトをつくりましたぁーーーーーー！　",
+      "date": "2026/11/29",
+      "category": "スクリプト",
+      "body": "# どうもみなさんこんにちは私です\nということで今回ADBセットアップスクリプトを作りやした。\nみなさん、adbを設定するとき環境変数いじるのめんどくさいでしょ（）\nうんうんそうだよね！めんどくさいよね\nということで、PowerShellで、作りました！\nGithubで公開したといたので貼っておくぜベイベー\n\n[セットアップスクリプト](https://github.com/tahi-mirusen/Adb-setup/releases/tag/ADBtool)",
+      "format": "markdown",
+      "cover": "uploads/1fa352aa-a136-4544-9b79-348620056679.png",
+      "coverAlt": ""
+    },
+    {
       "id": "entry-4f1dea13-9eb1-4610-93e7-d6022300b16e",
       "title": "自己紹介",
       "date": "1919/8/10",
