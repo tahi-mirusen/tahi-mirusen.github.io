@@ -11,6 +11,16 @@
   ],
   "posts": [
     {
+      "id": "entry-8053d158-29f5-4b55-a9bf-d18fa469c029",
+      "title": "WinTabOSをリリースしましたぁー！",
+      "date": "2026/12/15",
+      "category": "Android",
+      "body": "皆さん、使わなくなった！タブレットありますよね。\nそんなあなたにはこちら！\n# WinTabOS　こちらのアプリは、サーバー化をすることができ、ローカルサーバーを建てれる他、NAS化などもできまうす。\n結構作り込んだので使ってみてね！\nダウンロードページ\n[WinTabOS](https://tahi-mirusen.github.io/tablet-launcher/)\n\nいやあー結構すごいねぇ。AIで全て無料プランで作ったからね。\n\n使用ソフト\nDevin\nGoogle AIモード（4 Hydrogen）",
+      "format": "markdown",
+      "cover": "",
+      "coverAlt": ""
+    },
+    {
       "id": "entry-2a3cd3db-7c10-45c0-9bc6-f7a0f5122ce5",
       "title": "ADBセットアップスクリプトをつくりましたぁーーーーーー！　",
       "date": "2026/11/29",
